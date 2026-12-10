@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TenetiSrujana/SQL/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TenetiSrujana/SQL/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/TenetiSrujana/SQL/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/TenetiSrujana/SQL/tree/master/0045-jump-game-ii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/TenetiSrujana/SQL/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/TenetiSrujana/SQL/tree/master/0169-majority-element) |
 ## Divide and Conquer
 |  |
