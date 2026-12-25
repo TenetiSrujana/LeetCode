@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/TenetiSrujana/SQL/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/TenetiSrujana/SQL/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/TenetiSrujana/SQL/tree/master/0217-contains-duplicate) |
+| [1480-running-sum-of-1d-array](https://github.com/TenetiSrujana/SQL/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/TenetiSrujana/SQL/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
