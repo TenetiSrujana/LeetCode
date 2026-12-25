@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/TenetiSrujana/SQL/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/TenetiSrujana/SQL/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/TenetiSrujana/SQL/tree/master/0189-rotate-array) |
+| [0344-reverse-string](https://github.com/TenetiSrujana/SQL/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
 | ------- |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/TenetiSrujana/SQL/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
