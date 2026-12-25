@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0189-rotate-array](https://github.com/TenetiSrujana/SQL/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/TenetiSrujana/SQL/tree/master/0217-contains-duplicate) |
 | [1480-running-sum-of-1d-array](https://github.com/TenetiSrujana/SQL/tree/master/1480-running-sum-of-1d-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/TenetiSrujana/SQL/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0088-merge-sorted-array](https://github.com/TenetiSrujana/SQL/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/TenetiSrujana/SQL/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/TenetiSrujana/SQL/tree/master/0344-reverse-string) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/TenetiSrujana/SQL/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Sorting
 |  |
 | ------- |
@@ -122,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0344-reverse-string](https://github.com/TenetiSrujana/SQL/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/TenetiSrujana/SQL/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Simulation
 |  |
 | ------- |
