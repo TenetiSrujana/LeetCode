@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/TenetiSrujana/SQL/tree/master/0189-rotate-array) |
+| [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/TenetiSrujana/SQL/tree/master/2235-add-two-integers) |
 ## Dynamic Programming
 |  |
@@ -114,4 +115,12 @@ A collection of LeetCode questions to ace the coding interview!
 | [0045-jump-game-ii](https://github.com/TenetiSrujana/SQL/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/TenetiSrujana/SQL/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/TenetiSrujana/SQL/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## String
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
