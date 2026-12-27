@@ -3,7 +3,7 @@ class Solution(object):
 
         if len(s) != len(t):
             return False
-            
+
         count_s = { }
         for ch in s:
             count_s[ch] = count_s.get(ch,0)+1
@@ -13,3 +13,9 @@ class Solution(object):
             count_t[ch] = count_t.get(ch,0)+1
         
         return count_s == count_t
+
+
+# This also correct
+'''class Solution(object):
+    def isAnagram(self, s, t):
+        return sorted(s) == sorted(t)'''
