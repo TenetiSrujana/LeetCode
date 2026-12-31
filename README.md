@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0217-contains-duplicate](https://github.com/TenetiSrujana/SQL/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/TenetiSrujana/SQL/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/TenetiSrujana/SQL/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/TenetiSrujana/SQL/tree/master/0387-first-unique-character-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0169-majority-element](https://github.com/TenetiSrujana/SQL/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/TenetiSrujana/SQL/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/TenetiSrujana/SQL/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0242-valid-anagram](https://github.com/TenetiSrujana/SQL/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/TenetiSrujana/SQL/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/TenetiSrujana/SQL/tree/master/0383-ransom-note) |
+| [0387-first-unique-character-in-a-string](https://github.com/TenetiSrujana/SQL/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/TenetiSrujana/SQL/tree/master/0412-fizz-buzz) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/TenetiSrujana/SQL/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Simulation
@@ -144,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/TenetiSrujana/SQL/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/TenetiSrujana/SQL/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
